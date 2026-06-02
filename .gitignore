@@ -1,0 +1,33 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# Cargo.lock is intentionally committed: claude-watch is a binary, so a
+# locked, reproducible dependency set is what we want. Do not ignore it.
+
+# Backtrace / profiling output
+*.profraw
+perf.data
+perf.data.old
+flamegraph.svg
+
+# Environment / secrets
+.env
+.env.*
+
+# Editor / IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+.\#*
+\#*\#
+
+# OS cruft
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+desktop.ini
